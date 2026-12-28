@@ -1,33 +1,39 @@
-# AI Agent 技术周报 · 2026-W52（2026-12-13 – 2026-12-21）
+# AI Agent 技术周报 · 2026-W53（2026-12-20 – 2026-12-28）
 
-> 本期 **25** 条 ｜ 覆盖窗口 2026-12-13 ~ 2026-12-21（UTC）｜ 抓取源 12/18 健康
+> 本期 **25** 条 ｜ 覆盖窗口 2026-12-20 ~ 2026-12-28（UTC）｜ 抓取源 13/18 健康
 > ⚠️ 可信度为规则自动标注，重要决策前请人工复核原文
-> 生成时间：2026-12-21 16:51 UTC+8
+> 生成时间：2026-12-28 17:46 UTC+8
 
 ## 🔥 本周速览（TL;DR）
 
-1. **openai/openai-agents-python v1.0.0-alpha.7 — OpenAI Agents SDK v1.0.0-alpha.7** — ## OpenAI Agents SDK for Python v1.0.0-alpha.7
+1. **huggingface/smolagents v1.26.2 — v1.26.2** — ## Bug Fixes 🐛
 
-Code Mode now works with stored Responses.（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
+* Give each `GradioUI` session its own agent by @albertvillanova in https://github.com/huggingface/smola（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
 
-2. **openai/openai-agents-python v0.28.0 — v0.28.0** — ## [0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)
+2. **openai/openai-agents-python v0.29.0 — v0.29.0** — ## [0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)
 
 
 ### Features
 
 * add（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
 
-3. **huggingface/smolagents v1.26.1 — v1.26.1** — ## Bug Fixes 🐛
+3. **openai/openai-agents-python v0.30.0 — v0.30.0** — ## [0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)
 
-* Load tokenizer and processor from the same revision as the model by @albertvillanova in https://github（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
 
-4. **google/adk-python v2.17.0 — v2.17.0** — ## [2.17.0](https://github.com/google/adk-python/compare/v2.16.1...v2.17.0) (2026-12-15)
+### Features
 
-### Highlights
+* con（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
 
-This release e（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
+4. **crewAIInc/crewAI 1.15.55 — 1.15.55** — ## What's Changed
 
-5. **openai-agents 0.28.0 发布** — openai-agents 发布新版本 0.28.0（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
+### Features
+- Add XLSXSearchTool for semantic search over Excel files
+- Implement reasoning_effort f（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
+
+5. **agno-agi/agno v3.3.6 — v3.3.6** — # Changelog
+
+## New Features:
+- **DocsKnowledge**: Index a documentation site from its root URL or `llms.txt` with `D（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一手）
 
 
 
@@ -36,73 +42,108 @@ This release e（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一
 
 ## 🧩 框架与工具更新
 
-### 1. huggingface/smolagents v1.26.1 — v1.26.1
-- **来源**：https://github.com/huggingface/smolagents/releases/tag/v1.26.1 ｜ github_releases_tier1 ｜ 2026-12-16
+### 1. huggingface/smolagents v1.26.2 — v1.26.2
+- **来源**：https://github.com/huggingface/smolagents/releases/tag/v1.26.2 ｜ github_releases_tier1 ｜ 2026-12-24
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
 - **要点**：## Bug Fixes 🐛
 
-* Load tokenizer and processor from the same revision as the model by @albertvillanova in https://github（自动摘要，未润色）
+* Give each `GradioUI` session its own agent by @albertvillanova in https://github.com/huggingface/smola（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 2. openai-agents 0.28.0 发布
-- **来源**：https://pypi.org/project/openai-agents/0.28.0/ ｜ pypi_versions ｜ 2026-12-18
+### 2. openai-agents 0.29.0 发布
+- **来源**：https://pypi.org/project/openai-agents/0.29.0/ ｜ pypi_versions ｜ 2026-12-21
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+1 互证+0
-- **要点**：openai-agents 发布新版本 0.28.0（自动摘要，未润色）
+- **要点**：openai-agents 发布新版本 0.29.0（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 3. pydantic/pydantic-ai v2.82.0 — v2.82.0 (2026-12-16)
-- **来源**：https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0 ｜ github_releases_tier1 ｜ 2026-12-16
-- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：<!-- Release notes generated using configuration in .github/release.yml at faf7d73d3eef8e9a9859b720652c83002d86ed29 -->（自动摘要，未润色）
+### 3. openai-agents 0.30.0 发布
+- **来源**：https://pypi.org/project/openai-agents/0.30.0/ ｜ pypi_versions ｜ 2026-12-24
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+1 互证+0
+- **要点**：openai-agents 发布新版本 0.30.0（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 4. All-Hands-AI/OpenHands v1.55.0 — v1.55.0
-- **来源**：https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0 ｜ github_releases_tier1 ｜ 2026-12-18
-- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：## 1.55.0 (2026-12-18)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's C（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 5. pydantic/pydantic-ai v2.83.0 — v2.83.0 (2026-12-19)
-- **来源**：https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0 ｜ github_releases_tier1 ｜ 2026-12-19
-- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：<!-- Release notes generated using configuration in .github/release.yml at 673c8b24bda051be5b0c27bf9dbbdcfb6d20b6c7 -->
-（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 6. All-Hands-AI/OpenHands v1.57.0 — v1.57.0
-- **来源**：https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0 ｜ github_releases_tier1 ｜ 2026-12-18
-- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：## 1.57.0 (2026-12-18)
-
-<!-- Release notes generated using configuration in .github/release.yml at main -->
-
-## What's C（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 7. modelcontextprotocol/servers v2.9.0 — v2.9.0
-- **来源**：https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0 ｜ github_releases_tier1 ｜ 2026-12-18
+### 4. modelcontextprotocol/servers v2.10.0 — v2.10.0
+- **来源**：https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0 ｜ github_releases_tier1 ｜ 2026-12-25
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
 - **要点**：## Packages
 
 | Package | Version | Registry | In this release |
 | --- | --- | --- | --- |
 | `@modelcontextprotocol/s（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 5. All-Hands-AI/OpenHands v1.60.0 — v1.60.0
+- **来源**：https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0 ｜ github_releases_tier1 ｜ 2026-12-24
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
+- **要点**：## 1.60.0 (2026-12-24)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's C（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 6. All-Hands-AI/OpenHands v1.59.0 — v1.59.0
+- **来源**：https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0 ｜ github_releases_tier1 ｜ 2026-12-23
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
+- **要点**：## 1.59.0 (2026-12-23)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's C（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 7. All-Hands-AI/OpenHands v1.58.0 — v1.58.0
+- **来源**：https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0 ｜ github_releases_tier1 ｜ 2026-12-21
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
+- **要点**：## 1.58.0 (2026-12-21)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's C（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 8. masonzhou848/agno-agents — Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and m
+- **来源**：https://github.com/masonzhou848/agno-agents ｜ github_new_repos ｜ 2026-12-22
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=community(3) 证据链+2 互证+0
+- **要点**：Agno Agents is a multi-agent framework for building and running AI agent teams.（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 9. Cli-red/autogen — Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, cust
+- **来源**：https://github.com/Cli-red/autogen ｜ github_new_repos ｜ 2026-12-22
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=community(3) 证据链+2 互证+0
+- **要点**：Autogen is a code generation tool for multi-agent LLM workflows on Windows.（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 10. Mervew2003/langgraph — Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and
+- **来源**：https://github.com/Mervew2003/langgraph ｜ github_new_repos ｜ 2026-12-22
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=community(3) 证据链+2 互证+0
+- **要点**：Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 11. Celiknaledi1987/phidata — Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and mod
+- **来源**：https://github.com/Celiknaledi1987/phidata ｜ github_new_repos ｜ 2026-12-22
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=community(3) 证据链+2 互证+0
+- **要点**：Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and mod（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
@@ -114,34 +155,26 @@ This release e（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一
 
 ## 📄 论文与算法
 
-### 1. AION: Agentic Intent-Driven Orchestration for AI-Native 6G
-- **来源**：https://arxiv.org/abs/2612.30927v1 ｜ arxiv_agent ｜ 2026-12-18
-- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+1；预印本封顶至4；预印本未经同行评议
-- **要点**：Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and netwo（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 2. Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers
-- **来源**：https://arxiv.org/abs/2612.31191v1 ｜ arxiv_agent ｜ 2026-12-18
+### 1. RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
+- **来源**：https://arxiv.org/abs/2612.41368v1 ｜ arxiv_agent ｜ 2026-12-24
 - **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+0；预印本封顶至4；预印本未经同行评议
-- **要点**：Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its relia（自动摘要，未润色）
+- **要点**：Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding age（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 3. Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence
-- **来源**：https://arxiv.org/abs/2612.30761v1 ｜ arxiv_agent ｜ 2026-12-18
-- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+1；预印本封顶至4；预印本未经同行评议
-- **要点**：Many LLM agent frameworks for automated discovery have emerged recently.（自动摘要，未润色）
+### 2. Full Page ≠ Last Page: artifact for "A Full Page Is Not the Last Page: Which Completeness Signals Do LLM Agents Act On?"
+- **来源**：https://doi.org/10.5281/zenodo.25696605 ｜ openalex_agent ｜ 2026-12-27
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=venue(5) 证据链+1 互证+0
+- **要点**：Artifact for the paper "A Full Page Is Not the Last Page: Which Completeness Signals Do LLM Agents Act On?" (ICAART 2027（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 4. What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems
-- **来源**：https://arxiv.org/abs/2612.28759v1 ｜ arxiv_cl ｜ 2026-12-17
+### 3. Proportional Cake Cutting in Linear Expected Queries
+- **来源**：https://arxiv.org/abs/2612.40953v1 ｜ arxiv_agent ｜ 2026-12-24
 - **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+0；预印本封顶至4；预印本未经同行评议
-- **要点**：Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)?（自动摘要，未润色）
+- **要点**：In proportional cake cutting, each of $n$ agents must receive at least $1/n$ of her value for the cake.（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
@@ -153,20 +186,10 @@ This release e（自动摘要，未润色）（🟢 ★★★★★ A+ 官方一
 
 ## 🔌 协议与标准
 
-### 1. openai/openai-agents-python v1.0.0-alpha.7 — OpenAI Agents SDK v1.0.0-alpha.7
-- **来源**：https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7 ｜ github_releases_tier1 ｜ 2026-12-14
+### 1. openai/openai-agents-python v0.29.0 — v0.29.0
+- **来源**：https://github.com/openai/openai-agents-python/releases/tag/v0.29.0 ｜ github_releases_tier1 ｜ 2026-12-21
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：## OpenAI Agents SDK for Python v1.0.0-alpha.7
-
-Code Mode now works with stored Responses.（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 2. openai/openai-agents-python v0.28.0 — v0.28.0
-- **来源**：https://github.com/openai/openai-agents-python/releases/tag/v0.28.0 ｜ github_releases_tier1 ｜ 2026-12-18
-- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：## [0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)
+- **要点**：## [0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)
 
 
 ### Features
@@ -176,77 +199,80 @@ Code Mode now works with stored Responses.（自动摘要，未润色）
 - **开发建议**：—
 
 
-### 3. google/adk-python v2.17.0 — v2.17.0
-- **来源**：https://github.com/google/adk-python/releases/tag/v2.17.0 ｜ github_releases_tier1 ｜ 2026-12-17
+### 2. openai/openai-agents-python v0.30.0 — v0.30.0
+- **来源**：https://github.com/openai/openai-agents-python/releases/tag/v0.30.0 ｜ github_releases_tier1 ｜ 2026-12-24
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：## [2.17.0](https://github.com/google/adk-python/compare/v2.16.1...v2.17.0) (2026-12-15)
+- **要点**：## [0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)
 
-### Highlights
 
-This release e（自动摘要，未润色）
+### Features
+
+* con（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 4. agno-agi/agno v3.3.5 — v3.3.5
-- **来源**：https://github.com/agno-agi/agno/releases/tag/v3.3.5 ｜ github_releases_tier1 ｜ 2026-12-18
-- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：# Changelog
-
-## New Features:
-- **Decision Models**: A new model type that answers typed questions with probabilities（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 5. agno-agi/agno v3.3.4 — v3.3.4
-- **来源**：https://github.com/agno-agi/agno/releases/tag/v3.3.4 ｜ github_releases_tier1 ｜ 2026-12-14
-- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：# Changelog
-
-## New Features:
-- **Company Findings**: Routines and agents can report discoveries on a Goal with `repo（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 6. crewAIInc/crewAI 1.15.53 — 1.15.53
-- **来源**：https://github.com/crewAIInc/crewAI/releases/tag/1.15.53 ｜ github_releases_tier1 ｜ 2026-12-18
+### 3. crewAIInc/crewAI 1.15.55 — 1.15.55
+- **来源**：https://github.com/crewAIInc/crewAI/releases/tag/1.15.55 ｜ github_releases_tier1 ｜ 2026-12-26
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
 - **要点**：## What's Changed
 
 ### Features
-- Add optional `openpyxl` support for CrewAI.（自动摘要，未润色）
+- Add XLSXSearchTool for semantic search over Excel files
+- Implement reasoning_effort f（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 7. google/adk-python v1.40.0 — v1.40.0
-- **来源**：https://github.com/google/adk-python/releases/tag/v1.40.0 ｜ github_releases_tier1 ｜ 2026-12-18
+### 4. agno-agi/agno v3.3.6 — v3.3.6
+- **来源**：https://github.com/agno-agi/agno/releases/tag/v3.3.6 ｜ github_releases_tier1 ｜ 2026-12-23
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：## [1.40.0](https://github.com/google/adk-python/compare/v1.39.1...v1.40.0) (2026-12-18)
+- **要点**：# Changelog
 
-### Security Hardening
-
-* **ag（自动摘要，未润色）
+## New Features:
+- **DocsKnowledge**: Index a documentation site from its root URL or `llms.txt` with `D（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 8. mcp 2.4.0 发布
-- **来源**：https://pypi.org/project/mcp/2.4.0/ ｜ pypi_versions ｜ 2026-12-18
+### 5. mcp 2.4.1 发布
+- **来源**：https://pypi.org/project/mcp/2.4.1/ ｜ pypi_versions ｜ 2026-12-23
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+1 互证+0
-- **要点**：mcp 发布新版本 2.4.0（自动摘要，未润色）
+- **要点**：mcp 发布新版本 2.4.1（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
 
-### 9. modelcontextprotocol/python-sdk v2.4.0 — v2.4.0 - New OAuth client, Skills, extensions API, and middleware
-- **来源**：https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0 ｜ github_releases_tier1 ｜ 2026-12-18
+### 6. modelcontextprotocol/python-sdk v2.4.1 — v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging
+- **来源**：https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1 ｜ github_releases_tier1 ｜ 2026-12-21
 - **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=official(5) 证据链+2 互证+0
-- **要点**：## 🔐 New OAuth client, Skills, extensions API, and middleware
+- **要点**：## ⚡ Bounded JSON decoding, elicitation lists, and Rich logging
 
-`mcp` 2.4.0 introduces a batteries-included OAuth client （自动摘要，未润色）
+`mcp` 2.4.1 tightens request parsing and logging bounds（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 7. Seq 724_ Primary Archival Provenance of the March 30, 2025 (01:31 JST) Survey Report Integrating Agent Experience (AX), General Intelligence Agents (GIA), Simulation Market Agents (SMA), and Real-Time Optimization (RTO): Authenticated Delegation, Adaptive UX Engines, Multi-Domain MAS Benchmarks, and Zero-PII Human-in-Command Audit
+- **来源**：https://doi.org/10.5281/zenodo.25698468 ｜ openalex_agent ｜ 2026-12-27
+- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+0；预印本封顶至4；预印本未经同行评议
+- **要点**：This working monograph archives via Zero-Plate text transcription and conducts a Human-in-Command (HIC) bibliographic an（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 8. brooks-fedor61/letta-memgpt — Letta MemGPT is an open-source agent framework for building stateful LLM agents with persistent memory. Supports tiered 
+- **来源**：https://github.com/brooks-fedor61/letta-memgpt ｜ github_new_repos ｜ 2026-12-22
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=community(3) 证据链+2 互证+0
+- **要点**：Letta MemGPT is an open-source agent framework for building stateful LLM agents with persistent memory.（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 9. Raqeeb CloudGuard: A Unified, Offline-First Pre-Deployment Security Validation Framework for Cloud Infrastructure, Containers, and Agentic AI Workspaces
+- **来源**：https://doi.org/10.5281/zenodo.25671764 ｜ openalex_agent ｜ 2026-12-27
+- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+0；预印本封顶至4；预印本未经同行评议
+- **要点**：Background: Contemporary cloud-native engineering increasingly couples declarative Infrastructure as Code (IaC) and cont（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
@@ -261,42 +287,18 @@ This release e（自动摘要，未润色）
 
 ## 🔍 评测·可观测·安全
 
-### 1. PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?
-- **来源**：https://arxiv.org/abs/2612.31262v1 ｜ arxiv_agent ｜ 2026-12-18
+### 1. Data of QuantumAgentLab: Benchmarking Autonomous LLM Agents against Information-Optimal Planning for Experiments on Quantum Hardware
+- **来源**：https://doi.org/10.5281/zenodo.25698005 ｜ openalex_agent ｜ 2026-12-27
+- **可信度**：🟢 **★★★★★ A+ 官方一手** — 来源=venue(5) 证据链+1 互证+0
+- **要点**：Data of the article "QuantumAgentLab: Benchmarking Autonomous LLM Agents against Information-Optimal Planning for Experi（自动摘要，未润色）
+- **为什么重要**：—
+- **开发建议**：—
+
+
+### 2. RL4BEM: a Reinforcement Learning Framework for Building Energy Management
+- **来源**：https://arxiv.org/abs/2612.41278v1 ｜ arxiv_agent ｜ 2026-12-24
 - **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+0；预印本封顶至4；预印本未经同行评议
-- **要点**：While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 2. Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents
-- **来源**：https://arxiv.org/abs/2612.30413v1 ｜ arxiv_agent ｜ 2026-12-18
-- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+1；预印本封顶至4；预印本未经同行评议
-- **要点**：LLM doctors are increasingly popular due to their accessibility, speed and low cost.（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 3. When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving
-- **来源**：https://arxiv.org/abs/2612.29683v1 ｜ arxiv_agent ｜ 2026-12-17
-- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+0；预印本封顶至4；预印本未经同行评议
-- **要点**：The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deploymen（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 4. DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents
-- **来源**：https://arxiv.org/abs/2612.30799v1 ｜ arxiv_agent ｜ 2026-12-18
-- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+0；预印本封顶至4；预印本未经同行评议
-- **要点**：Long-horizon language agents need compact persistent state that preserves distinctions in past experience relevant to fu（自动摘要，未润色）
-- **为什么重要**：—
-- **开发建议**：—
-
-
-### 5. THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules
-- **来源**：https://arxiv.org/abs/2612.30616v1 ｜ arxiv_agent ｜ 2026-12-18
-- **可信度**：🟢 **★★★★ A 高** — 来源=preprint(4) 证据链+1 互证+1；预印本封顶至4；预印本未经同行评议
-- **要点**：We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using text（自动摘要，未润色）
+- **要点**：Hybrid energy systems, such as multi-source heat pumps, can improve HVAC and Building Energy Management (BEM) efficiency（自动摘要，未润色）
 - **为什么重要**：—
 - **开发建议**：—
 
@@ -314,9 +316,9 @@ This release e（自动摘要，未润色）
 | P0 | MCP / 工具标准化 | 工具接入正在从各写各的走向统一协议，越早掌握越省事 | 用官方 SDK 把一个内部 API 封装成 MCP Server，接入两个不同客户端 | 团队可复用的 MCP Server 包 |
 | P1 | Agent 评测与回归 | 没有评测集的 Agent 无法安全上线和迭代 | 搭 20 条离线用例集 + 全链路 trace，接入 CI | 评测流水线 + 通过率看板 |
 | P2 | 上下文工程与记忆策略 | 长程任务的主要失败点不是模型能力而是上下文管理 | 对比 3 种记忆压缩策略在自有任务上的成功率与 token 成本 | 压测对比报告 |
-| P1 | 本期热词：rl | 本期出现 29 次，是当前社区焦点 | 找 1 篇涉及 rl 的原文精读，并在本地项目做一次最小验证 | 200 字笔记 + 可运行片段 |
-| P2 | 本期热词：benchmark | 本期出现 13 次，是当前社区焦点 | 找 1 篇涉及 benchmark 的原文精读，并在本地项目做一次最小验证 | 200 字笔记 + 可运行片段 |
-| P3 | 本期热词：rag | 本期出现 7 次，是当前社区焦点 | 找 1 篇涉及 rag 的原文精读，并在本地项目做一次最小验证 | 200 字笔记 + 可运行片段 |
+| P1 | 本期热词：rl | 本期出现 24 次，是当前社区焦点 | 找 1 篇涉及 rl 的原文精读，并在本地项目做一次最小验证 | 200 字笔记 + 可运行片段 |
+| P2 | 本期热词：memory | 本期出现 15 次，是当前社区焦点 | 找 1 篇涉及 memory 的原文精读，并在本地项目做一次最小验证 | 200 字笔记 + 可运行片段 |
+| P3 | 本期热词：rag | 本期出现 12 次，是当前社区焦点 | 找 1 篇涉及 rag 的原文精读，并在本地项目做一次最小验证 | 200 字笔记 + 可运行片段 |
 
 
 ## 🎯 本周三个动手任务
@@ -327,7 +329,7 @@ This release e（自动摘要，未润色）
 > 个人 SOP：周一 15min 读周报 → 周三 2h 精读+跑通 → 周四 2h 用到自己项目 → 周五 30min 写 200 字笔记。
 
 ## 🩺 数据健康
-- 正常源：arxiv_agent, arxiv_cl, arxiv_random_explore, openalex_agent, github_new_repos, openai_blog, langchain_blog, deepmind_blog, hn_agent, simonwillison, pypi_versions, github_releases_tier1
-- 失效源：`hf_daily_papers`（'dict' object has no attribute 'id'）`github_active_repos`（'NoneType' object is not subscriptable）`anthropic_eng`（404 Client Error: Not Found for url: https://www.anthropic.com/research/rss.xml）`llamaindex_blog`（404 Client Error: Not Found for url: https://www.llamaindex.ai/blog/rss.xml）`reddit_llmdevs`（429 Client Error: Too Many Requests for url: https://www.reddit.com/r/LLMDevs/new.rss）`infoq_cn`（404 Client Error: Not Found for url: https://www.infoq.cn/feed）
-- 本期过滤：噪声 100 条 ｜ 重复/历史 0 条 ｜ 低可信度 0 条
+- 正常源：arxiv_agent, arxiv_cl, arxiv_random_explore, openalex_agent, github_new_repos, github_active_repos, openai_blog, langchain_blog, deepmind_blog, hn_agent, simonwillison, pypi_versions, github_releases_tier1
+- 失效源：`hf_daily_papers`（429 Client Error: Too Many Requests for url: https://huggingface.co/api/daily_papers）`anthropic_eng`（404 Client Error: Not Found for url: https://www.anthropic.com/research/rss.xml）`llamaindex_blog`（404 Client Error: Not Found for url: https://www.llamaindex.ai/blog/rss.xml）`reddit_llmdevs`（429 Client Error: Too Many Requests for url: https://www.reddit.com/r/LLMDevs/new.rss）`infoq_cn`（404 Client Error: Not Found for url: https://www.infoq.cn/feed）
+- 本期过滤：噪声 60 条 ｜ 重复/历史 0 条 ｜ 低可信度 0 条
 - 时间窗：7 天 + 1 天重叠（防跨源时区滞后），历史去重窗口 14 天
